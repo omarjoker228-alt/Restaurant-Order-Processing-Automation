@@ -624,8 +624,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        1376,
-        1584
+        1088,
+        1152
       ],
       "id": "8c458e3c-404b-42fc-a71a-b6bed84ffc35",
       "name": "Is Media Message?1"
@@ -649,8 +649,8 @@
       "name": "menu_items1",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -673,8 +673,8 @@
       "name": "menu_categories1",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -705,8 +705,8 @@
       "name": "order_status_history1",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -734,13 +734,13 @@
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 2000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -852,13 +852,13 @@
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 4000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "googlePalmApi": {
-          "id": "XRgJyUqYOOcuK5PC",
+          "id": "DM0gdTRZygndvLBf",
           "name": "Google Gemini(PaLM) Api account"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -885,13 +885,13 @@
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 4000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "googlePalmApi": {
-          "id": "XRgJyUqYOOcuK5PC",
+          "id": "DM0gdTRZygndvLBf",
           "name": "Google Gemini(PaLM) Api account"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -987,8 +987,8 @@
       "name": "orders",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -1045,8 +1045,8 @@
       "type": "n8n-nodes-base.set",
       "typeVersion": 3.4,
       "position": [
-        1024,
-        1312
+        928,
+        1408
       ],
       "id": "7a99345a-2399-4662-976f-2c540dd7a2c4",
       "name": "Extract Message"
@@ -1061,8 +1061,8 @@
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        672,
-        896
+        688,
+        880
       ],
       "id": "b73ff6bd-93ce-46b5-b20f-881df2e96142",
       "name": "Sticky - 5a Chat Receive1"
@@ -1085,15 +1085,15 @@
     {
       "parameters": {
         "content": "##   الرد الذكي\n",
-        "height": 777,
-        "width": 1652,
+        "height": 1113,
+        "width": 2004,
         "color": 7
       },
       "type": "n8n-nodes-base.stickyNote",
       "typeVersion": 1,
       "position": [
-        2752,
-        1408
+        2896,
+        928
       ],
       "id": "8b5a9602-f9fa-4150-bff1-fc16014de1df",
       "name": "Sticky - 5c AI Reply1"
@@ -1226,8 +1226,8 @@
       "name": "Get many rows",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -1328,13 +1328,13 @@
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 2000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -1370,13 +1370,13 @@
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 2000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -1499,14 +1499,14 @@
         3680,
         3136
       ],
-      "onError": "continueErrorOutput",
-      "notes": "Asks Evolution for the file as base64 (needs DATABASE_SAVE_DATA_NEW_MESSAGE=true on the server)\n🔑 Credential: Header Auth — Evolution apikey (see note 🔑 2)",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueErrorOutput",
+      "notes": "Asks Evolution for the file as base64 (needs DATABASE_SAVE_DATA_NEW_MESSAGE=true on the server)\n🔑 Credential: Header Auth — Evolution apikey (see note 🔑 2)"
     },
     {
       "parameters": {
@@ -1570,13 +1570,13 @@
         3568
       ],
       "alwaysOutputData": true,
-      "notes": "🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -1595,13 +1595,13 @@
         3088
       ],
       "alwaysOutputData": true,
-      "notes": "Always returns the row (even for a duplicate) so storage_path is available for a retry. is_new = false for duplicates. apikey is stripped from raw\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Always returns the row (even for a duplicate) so storage_path is available for a retry. is_new = false for duplicates. apikey is stripped from raw\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -1657,14 +1657,14 @@
         3024,
         3040
       ],
-      "onError": "continueRegularOutput",
-      "notes": "Blue ticks via Evolution\n🔑 Credential: Header Auth — Evolution apikey (see note 🔑 2)",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueRegularOutput",
+      "notes": "Blue ticks via Evolution\n🔑 Credential: Header Auth — Evolution apikey (see note 🔑 2)"
     },
     {
       "parameters": {
@@ -1840,14 +1840,14 @@
         4272,
         3024
       ],
-      "onError": "continueErrorOutput",
-      "notes": "Private bucket: the Supabase API credential sends the service_role key\n🔑 Credential: Supabase API (see note 🔑 3)",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
-      }
+      },
+      "onError": "continueErrorOutput",
+      "notes": "Private bucket: the Supabase API credential sends the service_role key\n🔑 Credential: Supabase API (see note 🔑 3)"
     },
     {
       "parameters": {
@@ -1865,13 +1865,13 @@
         4592,
         2960
       ],
-      "notes": "Size estimated from the base64 length\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Size estimated from the base64 length\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -1889,13 +1889,13 @@
         4624,
         3328
       ],
-      "notes": "Reached from Get Media Base64 (error) or Upload to Storage (error)\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Reached from Get Media Base64 (error) or Upload to Storage (error)\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -1967,22 +1967,6 @@
     },
     {
       "parameters": {
-        "httpMethod": "POST",
-        "path": "wha",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.webhook",
-      "typeVersion": 2.1,
-      "position": [
-        736,
-        1520
-      ],
-      "id": "f1773348-71dc-4f79-9a05-d72ec1599572",
-      "name": "Webhook",
-      "webhookId": "be958617-465e-497f-a294-e9e054ed4312"
-    },
-    {
-      "parameters": {
         "operation": "executeQuery",
         "query": "select json_object_agg(config_key, config_value) as cfg\nfrom whatsapp.configurations\nwhere environment = 'production'\n  and not is_secret;",
         "options": {}
@@ -1995,13 +1979,13 @@
         1072,
         3136
       ],
-      "notes": "Non-secret settings in one row as an object (is_secret = false only)\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Non-secret settings in one row as an object (is_secret = false only)\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -2021,8 +2005,8 @@
       ],
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
       }
     },
@@ -2240,13 +2224,13 @@
         4224
       ],
       "webhookId": "res-wipe-all",
-      "notes": "يستقبل الطلب من زرار الداشبورد. Authentication = Header Auth: Name = x-webhook-secret ، Value = نفس N8N_WEBHOOK_SECRET",
       "credentials": {
         "httpHeaderAuth": {
           "id": "nasSn4ppjJhwba4G",
           "name": "faris account evo"
         }
-      }
+      },
+      "notes": "يستقبل الطلب من زرار الداشبورد. Authentication = Header Auth: Name = x-webhook-secret ، Value = نفس N8N_WEBHOOK_SECRET"
     },
     {
       "parameters": {
@@ -2278,13 +2262,13 @@
         1344,
         4208
       ],
-      "notes": "Real paths of every file in the bucket (storage.objects) + non-secret Supabase settings\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Real paths of every file in the bucket (storage.objects) + non-secret Supabase settings\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -2340,14 +2324,14 @@
         2016,
         4064
       ],
-      "onError": "continueRegularOutput",
-      "notes": "Deletes the files from disk through the Storage API. Deleting them with SQL only leaves them on disk\n🔑 Credential: Supabase API (see note 🔑 3)",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
-      }
+      },
+      "onError": "continueRegularOutput",
+      "notes": "Deletes the files from disk through the Storage API. Deleting them with SQL only leaves them on disk\n🔑 Credential: Supabase API (see note 🔑 3)"
     },
     {
       "parameters": {
@@ -2365,13 +2349,13 @@
         2272,
         4320
       ],
-      "notes": "Deletes messages and contacts and restarts the counters at 1. configurations and dashboard_agents are not touched\n🔑 Credential: Postgres (see note 🔑 1)",
       "credentials": {
         "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
+          "id": "xUyduAb3N2lrTxGM",
+          "name": "Postgres account"
         }
-      }
+      },
+      "notes": "Deletes messages and contacts and restarts the counters at 1. configurations and dashboard_agents are not touched\n🔑 Credential: Postgres (see note 🔑 1)"
     },
     {
       "parameters": {
@@ -2750,8 +2734,8 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        3536,
-        1488
+        3472,
+        1472
       ],
       "id": "d0a31295-8029-4cf9-b63d-651b604394cd",
       "name": "Log AI reply1",
@@ -2778,21 +2762,21 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.3,
       "position": [
-        4528,
-        1520
+        4400,
+        1504
       ],
       "id": "d8cd7ba1-9949-4143-a935-ab0a23b664d9",
       "name": "Send Image (Evolution)1",
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 2000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
-      }
+      },
+      "onError": "continueRegularOutput"
     },
     {
       "parameters": {
@@ -2822,8 +2806,8 @@
       "name": "image_url",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -2834,8 +2818,8 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        3936,
-        1488
+        3888,
+        1472
       ],
       "id": "7250ab4d-f046-4550-9edf-a9e3bf4409a4",
       "name": "Check Media Type"
@@ -3026,8 +3010,8 @@
       "name": "Get many rows2",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -3173,171 +3157,6 @@
     },
     {
       "parameters": {
-        "httpMethod": "POST",
-        "path": "restaurant-get-menu",
-        "responseMode": "responseNode",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.webhook",
-      "typeVersion": 2.1,
-      "position": [
-        880,
-        4624
-      ],
-      "id": "be1b463a-f976-46b4-b145-f7db856ddff5",
-      "name": "Webhook1",
-      "webhookId": "dc5146bc-16a9-40ad-8bf1-1717b0b13b79"
-    },
-    {
-      "parameters": {
-        "respondWith": "json",
-        "responseBody": "={{ $input.all().map(item => item.json) }}",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.respondToWebhook",
-      "typeVersion": 1.5,
-      "position": [
-        1296,
-        4624
-      ],
-      "id": "5429ec5c-47db-4e50-b162-435aaeeaac38",
-      "name": "Respond to Webhook1"
-    },
-    {
-      "parameters": {
-        "operation": "executeQuery",
-        "query": "SELECT id, name, price, category\nFROM menu_items\nWHERE available = true;",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.postgres",
-      "typeVersion": 2.7,
-      "position": [
-        1104,
-        4624
-      ],
-      "id": "49934c57-b9c7-46f2-bb2b-026921c74e33",
-      "name": "Execute a SQL query",
-      "credentials": {
-        "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
-        }
-      }
-    },
-    {
-      "parameters": {
-        "respondWith": "json",
-        "responseBody": "={{ $input.all().map(item => item.json) }}",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.respondToWebhook",
-      "typeVersion": 1.5,
-      "position": [
-        1328,
-        4928
-      ],
-      "id": "9de12be9-f3bd-42ac-ba06-bb0cd179412c",
-      "name": "Respond to Webhook2"
-    },
-    {
-      "parameters": {
-        "httpMethod": "POST",
-        "path": "create-order",
-        "responseMode": "responseNode",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.webhook",
-      "typeVersion": 2.1,
-      "position": [
-        864,
-        4928
-      ],
-      "id": "88d77cd8-4ff9-4569-8b65-7b194989c39f",
-      "name": "create-order",
-      "webhookId": "dc5146bc-16a9-40ad-8bf1-1717b0b13b79"
-    },
-    {
-      "parameters": {
-        "operation": "executeQuery",
-        "query": "INSERT INTO orders (customer_name, phone, notes, status, total, address)\nVALUES (\n    '{{ $json.body.customer_name }}', \n    '{{ $json.body.customer_phone }}', \n    '{{ $json.body.order_details }}', \n    'pending', \n    {{ $json.body.total || 0 }},\n    '{{ $json.body.address || \"استلام من المطعم\" }}'\n);",
-        "options": {}
-      },
-      "type": "n8n-nodes-base.postgres",
-      "typeVersion": 2.7,
-      "position": [
-        1104,
-        4928
-      ],
-      "id": "da36c146-fea3-433d-becc-7ec5ea3244a4",
-      "name": "Execute a SQL query1",
-      "credentials": {
-        "postgres": {
-          "id": "IpN3YyZwviNACrKt",
-          "name": "faris"
-        }
-      }
-    },
-    {
-      "parameters": {
-        "jsCode": "const NAME = 'مطعمنا';\nconst NL = String.fromCharCode(10);\n\nconst body = $('create-order').first().json.body || {};\nconst o = body.payload || {};\n\nconst number = String(o.phone || '').replace(/\\D/g, ''); // +2010... -> 2010...\nif (!number) return []; // مفيش رقم: مفيش رسالة\n\nconst items = (o.order_items || []).map(i => '• ' + i.qty + '× ' + i.name);\nconst when = new Date().toLocaleString('en-GB', { timeZone: 'Africa/Cairo', dateStyle: 'medium', timeStyle: 'short' });\n\nconst lines = [\n  '✅ *تم تأكيد طلبك بنجاح*',\n  NAME,\n  '',\n  '🧾 رقم الطلب: ' + (o.order_no ?? ''),\n  '👤 الاسم: ' + (o.customer_name || 'عميلنا العزيز'),\n  '🕒 وقت الطلب: ' + when,\n  '',\n  '*تفاصيل الطلب:*',\n  ...(items.length ? items : ['• لا توجد تفاصيل']),\n  '',\n  '💰 الإجمالي: ' + (o.total ?? '') + ' ج.م',\n  '💵 الدفع عند الاستلام',\n  '',\n  'شكراً لطلبك من ' + NAME + ' ❤️'\n];\n\nreturn [{ json: { number, text: lines.join(NL), event: 'order.created' } }];"
-      },
-      "type": "n8n-nodes-base.code",
-      "typeVersion": 2,
-      "position": [
-        1584,
-        4912
-      ],
-      "id": "47c34f10-5bca-4e07-a4b6-e4c059ac63a3",
-      "name": "buld  massege"
-    },
-    {
-      "parameters": {
-        "method": "POST",
-        "url": "http://evolution-api:8080/message/sendText/omar-wa",
-        "authentication": "genericCredentialType",
-        "genericAuthType": "httpHeaderAuth",
-        "sendBody": true,
-        "specifyBody": "json",
-        "jsonBody": "={{ { number: $json.number, text: $json.text } }}",
-        "options": {
-          "timeout": 30000
-        }
-      },
-      "type": "n8n-nodes-base.httpRequest",
-      "typeVersion": 4.3,
-      "position": [
-        1840,
-        4928
-      ],
-      "id": "c78394c5-97fc-4963-bfda-9f4f8e81313d",
-      "name": "Send via Evolution API19",
-      "retryOnFail": true,
-      "maxTries": 3,
-      "waitBetweenTries": 2000,
-      "credentials": {
-        "httpHeaderAuth": {
-          "id": "JtXmhvuLOzzR1nCv",
-          "name": "Evolution API (omar-wa)"
-        }
-      }
-    },
-    {
-      "parameters": {
-        "content": "## ai voice AGENT",
-        "height": 768,
-        "width": 1424
-      },
-      "type": "n8n-nodes-base.stickyNote",
-      "typeVersion": 1,
-      "position": [
-        720,
-        4512
-      ],
-      "id": "0de70e80-3ff1-49ad-8071-e21cb433c497",
-      "name": "Sticky Note6"
-    },
-    {
-      "parameters": {
         "jsCode": "const OWNER_PHONE = '';\nconst NAME = 'مطعمنا';\nconst SITE = 'https://restourant21.vercel.app';\nconst NL = String.fromCharCode(10);\nconst first = $input.first().json || {};\nconst b = first.body || first;\nconst o = b.payload || {};\nconst event = String(b.event || '');\nconst money = function (n) { return Number(n || 0).toLocaleString('en-US') + ' ج.م'; };\nconst code = o.order_no ? '#' + o.order_no : '#' + String(o.id || '').slice(0, 8).toUpperCase();\nconst pickup = o.order_type === 'pickup';\nconst link = SITE + '/invoice/' + (o.id || '');\nconst out = [];\nconst add = function (phone, text) {\n  if (phone && text) out.push({ json: { phone: String(phone), text: text, order_code: code, event: event } });\n};\n\nif (event === 'order.status_changed' && o.status === 'ready') {\n  const text = [\n    '┏━━━━━━━ 🛎️ *تحديث الطلب* ━━━━━━━┓',\n    '👤 *العميل:* ' + (o.customer_name || 'عزيزنا العميل'),\n    '🔖 *رقم الفاتورة:* ' + code,\n    '📞 *رقم الموبايل:* ' + (o.phone || ''),\n    '🚚 *نوع الطلب:* ' + (pickup ? 'استلام من المطعم' : 'توصيل للمنزل'),\n    '💰 *الحساب الإجمالي:* *' + money(o.total) + '*',\n    '─────────────────────────',\n    '✨ *شكراً لاختيارك ' + NAME + '!*',\n    '💬 *برجاء التواصل مع الإدارة لاستكمال وتأكيد طلبك لنبدأ تجهيزه فوراً.*',\n    '─────────────────────────',\n    '🔗 *رابط الفاتورة:* ' + link,\n    '┗━━━━━━━━━━━━━━━━━━━━━━━┛',\n    '❤️ *ننتظر رسالتك بكل شوق من ' + NAME + '*'\n  ].join(NL);\n  add(o.phone, text);\n}\nreturn out;"
       },
       "type": "n8n-nodes-base.code",
@@ -3393,8 +3212,8 @@
       "name": "delete",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -3442,8 +3261,8 @@
       "name": "Create order",
       "credentials": {
         "supabaseApi": {
-          "id": "gORl6muga8GaaYa2",
-          "name": "faris account"
+          "id": "Cidq4tBmqei3AKf4",
+          "name": "Supabase account"
         }
       }
     },
@@ -3457,15 +3276,15 @@
       "type": "n8n-nodes-base.telegramTrigger",
       "typeVersion": 1.5,
       "position": [
-        736,
-        1216
+        752,
+        1296
       ],
       "id": "212b81e1-72a4-40c2-b6b3-29e24b8d7a48",
       "name": "Telegram Trigger",
       "webhookId": "63fc1c02-c824-4caa-9cde-d11cf969b446",
       "credentials": {
         "telegramApi": {
-          "id": "WGAiq6CH29TmfuhN",
+          "id": "2FkJuQN80AZMrota",
           "name": "Telegram account"
         }
       }
@@ -3493,7 +3312,12 @@
     {
       "parameters": {
         "conditions": {
-          "combinator": "and",
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 4
+          },
           "conditions": [
             {
               "id": "vcm-1",
@@ -3506,12 +3330,7 @@
               "rightValue": ""
             }
           ],
-          "options": {
-            "caseSensitive": true,
-            "leftValue": "",
-            "typeValidation": "strict",
-            "version": 2
-          }
+          "combinator": "and"
         },
         "options": {}
       },
@@ -3520,8 +3339,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        1200,
-        1376
+        1120,
+        1440
       ],
       "notes": "Skip @g.us groups, fromMe, non-upsert events, and empty messages before LLM/media work."
     },
@@ -3590,8 +3409,8 @@
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.4,
       "position": [
-        4112,
-        1488
+        4208,
+        1440
       ],
       "notes": "True (output 0) runs first -> Send Text; False (output 1) runs second -> Send Image."
     },
@@ -3613,22 +3432,263 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.5,
       "position": [
-        4416,
-        1280
+        4512,
+        1312
       ],
       "retryOnFail": true,
       "maxTries": 3,
       "waitBetweenTries": 2000,
-      "onError": "continueRegularOutput",
       "credentials": {
         "httpHeaderAuth": {
           "id": "JtXmhvuLOzzR1nCv",
           "name": "Evolution API (omar-wa)"
         }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "wha",
+        "options": {}
+      },
+      "id": "2fe47af4-e68f-45f6-ba06-c10e20040f25",
+      "name": "Webhook1",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        720,
+        1568
+      ],
+      "webhookId": "060ae6c6-7451-4b5f-8571-d89b49a50cef"
+    },
+    {
+      "parameters": {
+        "schemaType": "manual",
+        "inputSchema": "{\n  \"type\": \"object\",\n  \"properties\": {\n    \"greeting\": { \"type\": \"string\" },\n    \"categories\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"properties\": {\n          \"category\": { \"type\": \"string\" },\n          \"items\": {\n            \"type\": \"array\",\n            \"items\": {\n              \"type\": \"object\",\n              \"properties\": {\n                \"name\": { \"type\": \"string\" },\n                \"price\": { \"type\": \"string\" },\n                \"description\": { \"type\": \"string\" },\n                \"image\": { \"type\": \"string\" }\n              },\n              \"required\": [\"name\"]\n            }\n          }\n        },\n        \"required\": [\"category\", \"items\"]\n      }\n    },\n    \"footer\": { \"type\": \"string\" }\n  }\n}",
+        "autoFix": true
+      },
+      "type": "@n8n/n8n-nodes-langchain.outputParserStructured",
+      "typeVersion": 1.3,
+      "position": [
+        4368,
+        1840
+      ],
+      "id": "1fcbce27-9c21-4bb8-a8bc-a0778ea6121c",
+      "name": "Structured Output Parser"
+    },
+    {
+      "parameters": {
+        "resource": "file",
+        "fileId": "={{ $('Telegram Trigger').item.json.message.from.id }}",
+        "additionalFields": {}
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1376,
+        1248
+      ],
+      "id": "adad772a-44a8-4805-8b15-89fa260fa79d",
+      "name": "Get a file",
+      "webhookId": "a2b28c1f-2683-47ec-9ec8-f3ff0ef0bd8b",
+      "credentials": {
+        "telegramApi": {
+          "id": "ONpbPCvOoX5GqEsY",
+          "name": "Telegram account 2"
+        }
       }
+    },
+    {
+      "parameters": {
+        "chatId": "={{ $('Telegram Trigger').item.json.message.chat.id }}",
+        "text": "={{ $json.text || $json.output || $('Telegram Trigger').item.json.message?.text || '' }}",
+        "additionalFields": {
+          "appendAttribution": false
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        4272,
+        944
+      ],
+      "id": "0a7b0d58-7f1c-4ba2-a1ba-4a71a4b03277",
+      "name": "Send a text message",
+      "webhookId": "27a7a88f-2bc3-4dfb-a50f-29cb1c564cee",
+      "credentials": {
+        "telegramApi": {
+          "id": "2FkJuQN80AZMrota",
+          "name": "Telegram account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": false,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 4
+          },
+          "conditions": [
+            {
+              "id": "9ad1cfc3-ae15-43ad-880d-fd3455b26ba7",
+              "leftValue": "={{ (() => { let tgChatId = ''; try { tgChatId = $('Telegram Trigger').first()?.json?.message?.chat?.id ?? $('Telegram Trigger').first()?.json?.chat?.id ?? ''; } catch (_) {} const platformField = String($json.platform || $json.source || $json.channel || $json.provider || $json.body?.platform || $json.body?.source || '').toLowerCase(); const hasTgStructure = Boolean($json.message?.chat?.id || $json.body?.message?.chat?.id || $json.chat?.id || tgChatId); const isWhatsAppJid = String($json.number || '').includes('@s.whatsapp.net') || String($json.number || '').includes('@g.us'); if (isWhatsAppJid && !hasTgStructure && !platformField.includes('telegram')) return false; return platformField.includes('telegram') || hasTgStructure; })() }}",
+              "rightValue": true,
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "name": "filter.operator.true"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.4,
+      "position": [
+        4048,
+        1072
+      ],
+      "id": "0b6c41ff-aa0e-422b-81c5-d4f0dc16011e",
+      "name": "If1"
     }
   ],
-  "pinData": {},
+  "pinData": {
+    "Webhook1": [
+      {
+        "json": {
+          "headers": {
+            "host": "16-192-89-166.sslip.io",
+            "user-agent": "axios/1.13.2",
+            "content-length": "1480",
+            "accept": "application/json, text/plain, */*",
+            "accept-encoding": "gzip, compress, deflate, br",
+            "content-type": "application/json",
+            "via": "1.1 Caddy",
+            "x-forwarded-for": "16.192.89.166",
+            "x-forwarded-host": "16-192-89-166.sslip.io",
+            "x-forwarded-proto": "https"
+          },
+          "params": {},
+          "query": {},
+          "body": {
+            "event": "messages.upsert",
+            "instance": "omar-wa",
+            "data": {
+              "key": {
+                "remoteJid": "201551319329@s.whatsapp.net",
+                "remoteJidAlt": "201551319329@s.whatsapp.net",
+                "fromMe": false,
+                "id": "AC4A8095027A85BF7DF40198412F4419",
+                "participant": "",
+                "addressingMode": "lid"
+              },
+              "pushName": "faris",
+              "status": "DELIVERY_ACK",
+              "message": {
+                "conversation": "السلام عليكم عاوز اطلب اوردر",
+                "messageContextInfo": {
+                  "threadId": [],
+                  "deviceListMetadata": {
+                    "senderKeyIndexes": [],
+                    "recipientKeyIndexes": [],
+                    "senderKeyHash": {
+                      "0": 93,
+                      "1": 250,
+                      "2": 62,
+                      "3": 179,
+                      "4": 28,
+                      "5": 150,
+                      "6": 144,
+                      "7": 131,
+                      "8": 18,
+                      "9": 8
+                    },
+                    "senderTimestamp": {
+                      "low": 1796740924,
+                      "high": 0,
+                      "unsigned": true
+                    },
+                    "recipientKeyHash": {
+                      "0": 250,
+                      "1": 23,
+                      "2": 26,
+                      "3": 228,
+                      "4": 106,
+                      "5": 114,
+                      "6": 43,
+                      "7": 245,
+                      "8": 185,
+                      "9": 80
+                    },
+                    "recipientTimestamp": {
+                      "low": 1796734053,
+                      "high": 0,
+                      "unsigned": true
+                    }
+                  },
+                  "deviceListMetadataVersion": 2,
+                  "messageSecret": {
+                    "0": 116,
+                    "1": 228,
+                    "2": 246,
+                    "3": 207,
+                    "4": 53,
+                    "5": 171,
+                    "6": 132,
+                    "7": 214,
+                    "8": 91,
+                    "9": 162,
+                    "10": 86,
+                    "11": 83,
+                    "12": 98,
+                    "13": 125,
+                    "14": 157,
+                    "15": 235,
+                    "16": 187,
+                    "17": 172,
+                    "18": 158,
+                    "19": 124,
+                    "20": 0,
+                    "21": 28,
+                    "22": 232,
+                    "23": 205,
+                    "24": 201,
+                    "25": 68,
+                    "26": 160,
+                    "27": 16,
+                    "28": 234,
+                    "29": 39,
+                    "30": 119,
+                    "31": 94
+                  }
+                }
+              },
+              "messageType": "conversation",
+              "messageTimestamp": 1796749076,
+              "instanceId": "b0e089b3-7042-41e9-a689-72cedd43f90c",
+              "source": "android"
+            },
+            "destination": "https://16-192-89-166.sslip.io/webhook/wha",
+            "date_time": "2026-12-08T18:57:56.371Z",
+            "sender": "201091367498@s.whatsapp.net",
+            "server_url": "https://16-192-89-166.sslip.io/evolution",
+            "apikey": "6EB4B4A0-2721-4710-89E7-AE19726DC6E9"
+          },
+          "webhookUrl": "https://16-192-89-166.sslip.io/webhook/wha",
+          "executionMode": "production"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
   "connections": {
     "Build message (ready)3": {
       "main": [
@@ -3859,6 +3919,11 @@
     "Is Media Message?1": {
       "main": [
         [
+          {
+            "node": "Get a file",
+            "type": "main",
+            "index": 0
+          },
           {
             "node": "Get Media Base64 (Evolution)",
             "type": "main",
@@ -4339,17 +4404,6 @@
         ]
       ]
     },
-    "Webhook": {
-      "main": [
-        [
-          {
-            "node": "Extract Message",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Load Config": {
       "main": [
         [
@@ -4629,72 +4683,6 @@
         ]
       ]
     },
-    "Webhook1": {
-      "main": [
-        [
-          {
-            "node": "Execute a SQL query",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Execute a SQL query": {
-      "main": [
-        [
-          {
-            "node": "Respond to Webhook1",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Respond to Webhook2": {
-      "main": [
-        [
-          {
-            "node": "buld  massege",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "create-order": {
-      "main": [
-        [
-          {
-            "node": "Execute a SQL query1",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "Execute a SQL query1": {
-      "main": [
-        [
-          {
-            "node": "Respond to Webhook2",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
-    "buld  massege": {
-      "main": [
-        [
-          {
-            "node": "Send via Evolution API19",
-            "type": "main",
-            "index": 0
-          }
-        ]
-      ]
-    },
     "Build message1": {
       "main": [
         [
@@ -4744,6 +4732,11 @@
         [
           {
             "node": "AI Agent1",
+            "type": "ai_languageModel",
+            "index": 0
+          },
+          {
+            "node": "Structured Output Parser",
             "type": "ai_languageModel",
             "index": 0
           }
@@ -4798,7 +4791,7 @@
       "main": [
         [
           {
-            "node": "Is Text Only?",
+            "node": "If1",
             "type": "main",
             "index": 0
           }
@@ -4822,9 +4815,60 @@
           }
         ]
       ]
+    },
+    "Webhook1": {
+      "main": [
+        [
+          {
+            "node": "Extract Message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Structured Output Parser": {
+      "ai_outputParser": [
+        [
+          {
+            "node": "AI Agent1",
+            "type": "ai_outputParser",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get a file": {
+      "main": [
+        [
+          {
+            "node": "Has Media?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "If1": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Is Text Only?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
-  "active": false,
+  "active": true,
   "settings": {
     "executionOrder": "v1",
     "binaryMode": "separate",
@@ -4833,12 +4877,14 @@
     "errorWorkflow": "Nlda4QCK9zhZ7tUB",
     "callerPolicy": "workflowsFromSameOwner"
   },
-  "versionId": "54485267-806f-498f-9107-0194d79ab76a",
+  "versionId": "ff81bfc5-368a-4f50-80ca-373005223feb",
   "meta": {
     "templateCredsSetupCompleted": true,
     "aiBuilderAssisted": true,
-    "builderVariant": "mcp"
+    "builderVariant": "mcp",
+    "instanceId": "8fbd070b0e8e5606fbcce216870971b5f08f5f543a8f4dd6a8378d8d40d746bc"
   },
+  "nodeGroups": [],
   "id": "3aXDdwbXO1LEQoN2",
   "tags": []
 }
